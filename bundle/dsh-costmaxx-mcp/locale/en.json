@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "CostMax command output compression",
+    "description": "Connects the local CostMax MCP server so the agent can run shell commands through costmax_run: it returns a compact summary of the output (failures, errors, test counts) and keeps the full raw output zstd-compressed and retrievable by digest, instead of putting megabytes of logs into the conversation. Commands run with your process permissions, so anything the command itself contacts leaves the machine. Local-first: CostMax sends no telemetry. Turning the plugin off simply removes the costmax_run tool — normal shell tools are unaffected."
+  }
+}

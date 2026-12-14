@@ -1,0 +1,32 @@
+{
+  "name": "@local/dsh-costmaxx-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CostMax MCP: сжимает вывод команд, оставляя полное доказательство в локальном хранилище.",
+  "type": "module",
+  "exports": {
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "mcp",
+    "costmax",
+    "context",
+    "token-optimization"
+  ],
+  "license": "MIT"
+}

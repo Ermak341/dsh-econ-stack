@@ -1,0 +1,13 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Локальные временные файлы
+*.bak
+*.bak-*
+*.tmp
+
+# Не коммитить скачанные бинарники
+tools/
+costmaxx
+costmaxx.exe
